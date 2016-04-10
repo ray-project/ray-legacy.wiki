@@ -1,6 +1,6 @@
 # Profiling the Photon backend
 
-Add the following to `scheduler.cc`` (or ``objstore.cc`` if you want to profile that):
+Add the following to `scheduler.cc` (or `objstore.cc` if you want to profile that):
 
 ```C++
 // other headers
