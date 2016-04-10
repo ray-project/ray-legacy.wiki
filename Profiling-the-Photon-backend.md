@@ -36,8 +36,16 @@ You also have to add the following line to ``CMakeLists.txt``:
 target_link_libraries(scheduler dl)
 ```
 
-Run the scheduler and the workers and once you are done, send SIGUSR1 to scheduler:
+and compile photon using
+
+```
+cmake -DCMAKE_CXX_FLAGS=-pg ..
+```
+
+Run the scheduler and the workers as usual and once you are done, send SIGUSR1 to scheduler:
 
 ```
 killall -s SIGUSR1 scheduler
 ```
+
+This creates a file `gmon.out` in the working directory of the scheduler, which can be inspected with `gprof`.
