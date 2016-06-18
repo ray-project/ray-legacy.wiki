@@ -1,1 +1,1 @@
-Welcome to the photon wiki!
+Welcome to the Ray wiki!
